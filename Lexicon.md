@@ -1,5 +1,3 @@
-# Lexicon
-
 ## Dimension
 
 In the most basic terms, a *dimension* is a *kind of thing that can be measured*. For example, you can measure distance or time. There may be many ways to measure any one dimension, as well as many conventions for doing so, but it remains a single dimension. For example, I may measure distance in meters or in feet, using a yardstick or by calculating how long it takes light to travel from one end to the other, but it is still a distance.

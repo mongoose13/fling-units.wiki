@@ -1,5 +1,3 @@
-# Migrating 2.x to 3.x
-
 Version 3.x of Fling Units introduces several breaking changes in order to improve the library's interface. This guide is geared towards helping to update your 2.x compatible code so you can take advantage of the improvements in 3.x.
 
 ## Dimensions

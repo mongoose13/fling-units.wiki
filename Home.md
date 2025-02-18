@@ -1,5 +1,3 @@
-# Fling Units
-
 A type-safe Dart library for unit conversion. Create and pass around abstractions of units and measurements to make your code cleaner and easier to read!
 
 ```dart

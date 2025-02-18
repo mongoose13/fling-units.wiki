@@ -1,3 +1,5 @@
+> _If you are migrating from version 2.x to 3.x, a lot has changed! See the [guide](Migration-Guide-2.x-to-3.x) for tips._
+
 A type-safe Dart library for unit conversion. Create and pass around abstractions of units and measurements to make your code cleaner and easier to read!
 
 ```dart

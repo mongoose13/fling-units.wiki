@@ -1,5 +1,3 @@
-# Cookbook
-
 ## Working with units
 
 You can refer to the core units directly, add a prefix before them, and/or define derived units via `per` and `dot` (or `square` and `cubic` for area and volume, respectively). Give your materpiece a name if you like:
